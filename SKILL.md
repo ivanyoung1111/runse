@@ -1,5 +1,5 @@
 ---
-name: humanizer-zh
+name: runse
 description: 编辑中文文章、评论和文档中的空话、重复及模板化表达，让文字更自然，同时保留事实、确定程度和作者声音。适用于润色已有文本，不用于判断作者身份或保证通过 AI 检测器。
 allowed-tools:
   - Read
